@@ -1,0 +1,12 @@
+# Виртуальное окружение
+env/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Другие временные файлы
+*.log
+*.cache
+.DS_Store  # Для Mac
