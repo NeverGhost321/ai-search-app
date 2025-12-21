@@ -27,4 +27,3 @@
 1. Склонируйте репозиторий:
    ```bash
    git clone https://github.com/NeverGhost321/ai-search-app
-   cd VKR
