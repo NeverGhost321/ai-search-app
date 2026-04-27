@@ -1,0 +1,29 @@
+# docker-compose.yml
+version: "3.8"
+
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - REDIS_URL=redis://redis:6379/0
+      - DATABASE_URL=sqlite:///./db.sqlite3
+      - SECRET_KEY=${SECRET_KEY:-dev_secret}
+    depends_on:
+      - redis
+    volumes:
+      - ./backend:/app
+      - backend_data:/app/data
+
+volumes:
+  redis_data:
+  backend_data:

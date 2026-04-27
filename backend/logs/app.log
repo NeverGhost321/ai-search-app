@@ -1,0 +1,1091 @@
+2026-04-23 03:46:56 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-23 03:47:33 | INFO     | logging_config:128 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-23 03:47:35 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-23 03:47:35 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'machine', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-23 03:47:36 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-23 03:47:36 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine (TTL: 3600s)
+2026-04-23 03:47:36 | INFO     | logging_config:150 | ✓ Search completed: 10 results
+2026-04-23 03:58:08 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-23 04:09:58 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-23 04:11:38 | INFO     | logging_config:130 | 🔍 Search: query='machine', category=cs.LG, sort=submittedDate/descending
+2026-04-23 04:11:40 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-23 04:11:40 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:cs.LG AND machine', 'start': 0, 'max_results': 50, 'sortBy': 'submittedDate', 'sortOrder': 'descending'}
+2026-04-23 04:12:10 | ERROR    | arxiv:60 | arXiv API error: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-23 04:12:10 | ERROR    | logging_config:156 | Search error: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-23 04:12:19 | INFO     | logging_config:130 | 🔍 Search: query='machine', category=cs.LG, sort=submittedDate/descending
+2026-04-23 04:12:19 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:cs.LG AND machine', 'start': 0, 'max_results': 50, 'sortBy': 'submittedDate', 'sortOrder': 'descending'}
+2026-04-23 04:12:27 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+machine&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending
+2026-04-23 04:12:27 | ERROR    | logging_config:156 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+machine&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending
+2026-04-23 04:12:30 | INFO     | logging_config:130 | 🔍 Search: query='machine', category=None, sort=submittedDate/descending
+2026-04-23 04:12:30 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine
+2026-04-23 04:12:30 | INFO     | logging_config:135 | ✓ Serving from cache
+2026-04-24 00:17:48 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 00:21:13 | INFO     | logging_config:135 | 🔍 Search: query='machine learning', category=None, sort=relevance/descending
+2026-04-24 00:21:16 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 00:21:16 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'machine%20learning', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:21:16 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 00:21:16 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine learning (TTL: 3600s)
+2026-04-24 00:21:16 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 00:21:21 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 00:21:21 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'machine', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:21:22 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-24 00:21:22 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine (TTL: 3600s)
+2026-04-24 00:21:22 | INFO     | logging_config:157 | ✓ Search completed: 50 results
+2026-04-24 00:21:32 | INFO     | logging_config:348 | 📄 Export request: query='', limit=10
+2026-04-24 00:21:32 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': '', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:21:33 | ERROR    | arxiv:60 | arXiv API error: 400 Client Error: Bad Request for url: https://export.arxiv.org/api/query?search_query=&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:21:33 | ERROR    | logging_config:361 | Export error: 400 Client Error: Bad Request for url: https://export.arxiv.org/api/query?search_query=&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:21:37 | INFO     | logging_config:348 | 📄 Export request: query='', limit=10
+2026-04-24 00:21:37 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': '', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:21:37 | ERROR    | arxiv:60 | arXiv API error: 400 Client Error: Bad Request for url: https://export.arxiv.org/api/query?search_query=&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:21:37 | ERROR    | logging_config:361 | Export error: 400 Client Error: Bad Request for url: https://export.arxiv.org/api/query?search_query=&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:22:30 | INFO     | logging_config:135 | 🔍 Search: query='quantum', category=None, sort=relevance/descending
+2026-04-24 00:22:30 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'quantum', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:22:31 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-24 00:22:31 | INFO     | cache:68 | ✓ Cache set: arxiv:search:quantum (TTL: 3600s)
+2026-04-24 00:22:31 | INFO     | logging_config:157 | ✓ Search completed: 50 results
+2026-04-24 00:22:36 | INFO     | logging_config:135 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 00:22:36 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:22:37 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-24 00:22:37 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-24 00:22:37 | INFO     | logging_config:157 | ✓ Search completed: 50 results
+2026-04-24 00:22:48 | INFO     | logging_config:348 | 📄 Export request: query='', limit=10
+2026-04-24 00:22:48 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': '', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:22:49 | ERROR    | arxiv:60 | arXiv API error: 400 Client Error: Bad Request for url: https://export.arxiv.org/api/query?search_query=&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:22:49 | ERROR    | logging_config:361 | Export error: 400 Client Error: Bad Request for url: https://export.arxiv.org/api/query?search_query=&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:25:47 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 00:26:13 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 00:26:15 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 00:26:15 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine
+2026-04-24 00:26:15 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 00:26:16 | INFO     | logging_config:345 | 📄 Export request: query='ai-search', limit=10
+2026-04-24 00:26:16 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'ai-search', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:26:46 | ERROR    | arxiv:60 | arXiv API error: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-24 00:26:46 | ERROR    | logging_config:370 | Failed to fetch articles: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-24 00:26:55 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 00:27:06 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 00:27:08 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 00:27:08 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine
+2026-04-24 00:27:08 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 00:27:11 | INFO     | logging_config:345 | 📄 Export request: query='ai-search', limit=10
+2026-04-24 00:27:11 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'ai-search', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:27:11 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=ai-search&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:27:11 | ERROR    | logging_config:370 | Failed to fetch articles: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=ai-search&start=0&max_results=10&sortBy=relevance&sortOrder=descending
+2026-04-24 00:29:01 | INFO     | logging_config:345 | 📄 Export request: query='ai-search', limit=10
+2026-04-24 00:29:01 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'ai-search', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:29:03 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 00:29:03 | INFO     | logging_config:391 | ✓ PDF generated: ai-search-report-ai_search-20260424.pdf (49094 bytes) from arxiv
+2026-04-24 00:31:35 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 00:31:36 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 00:31:38 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 00:31:38 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine
+2026-04-24 00:31:38 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 00:31:39 | INFO     | logging_config:345 | 📄 Export request: query='ai-search', limit=10
+2026-04-24 00:31:39 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'ai-search', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 00:31:40 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 00:31:40 | INFO     | logging_config:391 | ✓ PDF generated: ai-search-report-ai_search-20260424.pdf (50119 bytes) from arxiv
+2026-04-24 01:19:20 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:21:42 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 01:21:44 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 01:21:44 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'machine', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:21:45 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 01:21:45 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine (TTL: 3600s)
+2026-04-24 01:21:45 | INFO     | logging_config:157 | ✓ Search completed: 10 results
+2026-04-24 01:21:52 | INFO     | logging_config:345 | 📄 Export request: query='machine', limit=10
+2026-04-24 01:21:52 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine
+2026-04-24 01:21:52 | INFO     | logging_config:391 | ✓ PDF generated: ai-search-report-machine-20260424.pdf (50312 bytes) from cache
+2026-04-24 01:25:14 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=math, sort=relevance/descending
+2026-04-24 01:25:14 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:math AND machine', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:14 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:25:14 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine:cat:math (TTL: 3600s)
+2026-04-24 01:25:14 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:25:18 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 01:25:18 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine
+2026-04-24 01:25:18 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 01:25:26 | INFO     | logging_config:135 | 🔍 Search: query='machine', category=physics, sort=relevance/descending
+2026-04-24 01:25:26 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND machine', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:27 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:25:27 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine:cat:physics (TTL: 3600s)
+2026-04-24 01:25:27 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:25:33 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=None, sort=relevance/descending
+2026-04-24 01:25:33 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'qw', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:34 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 01:25:34 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qw (TTL: 3600s)
+2026-04-24 01:25:34 | INFO     | logging_config:157 | ✓ Search completed: 10 results
+2026-04-24 01:25:37 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=physics, sort=relevance/descending
+2026-04-24 01:25:37 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND qw', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:38 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:25:38 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qw:cat:physics (TTL: 3600s)
+2026-04-24 01:25:38 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:25:39 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=cs, sort=relevance/descending
+2026-04-24 01:25:39 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'qw', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:39 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 01:25:39 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qw:cat:cs (TTL: 3600s)
+2026-04-24 01:25:39 | INFO     | logging_config:157 | ✓ Search completed: 10 results
+2026-04-24 01:25:51 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=None, sort=relevance/descending
+2026-04-24 01:25:51 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:qw
+2026-04-24 01:25:51 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 01:25:53 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=physics, sort=relevance/descending
+2026-04-24 01:25:53 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:qw:cat:physics
+2026-04-24 01:25:53 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND qw', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:53 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:25:53 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qw:cat:physics (TTL: 3600s)
+2026-04-24 01:25:53 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:25:55 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=stat, sort=relevance/descending
+2026-04-24 01:25:55 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'qw', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:25:55 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 01:25:55 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qw:cat:stat (TTL: 3600s)
+2026-04-24 01:25:55 | INFO     | logging_config:157 | ✓ Search completed: 10 results
+2026-04-24 01:25:59 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=cs, sort=relevance/descending
+2026-04-24 01:25:59 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:qw:cat:cs
+2026-04-24 01:25:59 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 01:26:00 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=None, sort=relevance/descending
+2026-04-24 01:26:00 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:qw
+2026-04-24 01:26:00 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 01:26:00 | INFO     | logging_config:135 | 🔍 Search: query='qw', category=math, sort=relevance/descending
+2026-04-24 01:26:00 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:math AND qw', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:26:01 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:26:01 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qw:cat:math (TTL: 3600s)
+2026-04-24 01:26:01 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:26:09 | INFO     | logging_config:135 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 01:26:09 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:26:10 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 01:26:10 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-24 01:26:10 | INFO     | logging_config:157 | ✓ Search completed: 10 results
+2026-04-24 01:26:12 | INFO     | logging_config:135 | 🔍 Search: query='AI', category=cs, sort=relevance/descending
+2026-04-24 01:26:12 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:26:12 | INFO     | arxiv:96 | ✓ Parsed 10 articles from arXiv
+2026-04-24 01:26:12 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai:cat:cs (TTL: 3600s)
+2026-04-24 01:26:12 | INFO     | logging_config:157 | ✓ Search completed: 10 results
+2026-04-24 01:26:13 | INFO     | logging_config:135 | 🔍 Search: query='AI', category=math, sort=relevance/descending
+2026-04-24 01:26:13 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:math AND AI', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:26:13 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:26:13 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai:cat:math (TTL: 3600s)
+2026-04-24 01:26:13 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:26:14 | INFO     | logging_config:135 | 🔍 Search: query='AI', category=physics, sort=relevance/descending
+2026-04-24 01:26:14 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND AI', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 01:26:15 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 01:26:15 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai:cat:physics (TTL: 3600s)
+2026-04-24 01:26:15 | INFO     | logging_config:157 | ✓ Search completed: 0 results
+2026-04-24 01:27:11 | INFO     | logging_config:135 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 01:27:11 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-24 01:27:11 | INFO     | logging_config:140 | ✓ Serving from cache
+2026-04-24 01:34:17 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:34:20 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:39:06 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:41:05 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:41:08 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:44:03 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:44:06 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:46:24 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 01:48:21 | INFO     | logging_config:117 | Login attempt: dekslalka@gmail.com
+2026-04-24 01:48:21 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-24 01:48:22 | INFO     | logging_config:125 | ✓ Login successful: dekslalka@gmail.com
+2026-04-24 01:48:26 | INFO     | logging_config:427 |  Fetching profile for dekslalka@gmail.com
+2026-04-24 01:48:26 | INFO     | logging_config:724 | 📊 Fetching stats for dekslalka@gmail.com
+2026-04-24 01:48:26 | INFO     | logging_config:427 |  Fetching profile for dekslalka@gmail.com
+2026-04-24 01:48:26 | INFO     | logging_config:724 | 📊 Fetching stats for dekslalka@gmail.com
+2026-04-24 02:17:22 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 02:40:41 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 02:44:18 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 02:54:07 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 02:56:07 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 02:57:28 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:00:39 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:00:42 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:00:55 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:01:14 | INFO     | logging_config:96 | Registration attempt: asd@mail.ru
+2026-04-24 03:01:14 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-24 03:01:14 | INFO     | logging_config:107 | ✓ User registered: asd@mail.ru
+2026-04-24 03:01:52 | INFO     | logging_config:118 | Login attempt: Asd@mail.ru
+2026-04-24 03:01:52 | WARNING  | logging_config:122 | ✗ Failed login: Asd@mail.ru
+2026-04-24 03:01:58 | INFO     | logging_config:118 | Login attempt: asd@mail.ru
+2026-04-24 03:01:59 | INFO     | logging_config:126 | ✓ Login successful: asd@mail.ru
+2026-04-24 03:02:03 | INFO     | logging_config:428 |  Fetching profile for asd@mail.ru
+2026-04-24 03:02:03 | INFO     | logging_config:725 | 📊 Fetching stats for asd@mail.ru
+2026-04-24 03:02:03 | INFO     | logging_config:428 |  Fetching profile for asd@mail.ru
+2026-04-24 03:02:03 | INFO     | logging_config:725 | 📊 Fetching stats for asd@mail.ru
+2026-04-24 03:02:09 | INFO     | logging_config:477 | 📚 Fetching library with details for asd@mail.ru
+2026-04-24 03:02:09 | INFO     | logging_config:477 | 📚 Fetching library with details for asd@mail.ru
+2026-04-24 03:02:11 | INFO     | logging_config:548 | 🔍 Fetching search history for asd@mail.ru
+2026-04-24 03:02:11 | INFO     | logging_config:548 | 🔍 Fetching search history for asd@mail.ru
+2026-04-24 03:02:13 | INFO     | logging_config:632 | 💡 Generating recommendations for asd@mail.ru
+2026-04-24 03:02:13 | INFO     | logging_config:632 | 💡 Generating recommendations for asd@mail.ru
+2026-04-24 03:03:21 | INFO     | logging_config:96 | Registration attempt: Qwe@mail.ru
+2026-04-24 03:03:21 | INFO     | logging_config:107 | ✓ User registered: Qwe@mail.ru
+2026-04-24 03:03:37 | INFO     | logging_config:118 | Login attempt: Qwe@mail.ru
+2026-04-24 03:03:38 | INFO     | logging_config:126 | ✓ Login successful: Qwe@mail.ru
+2026-04-24 03:08:48 | INFO     | logging_config:428 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:08:48 | INFO     | logging_config:725 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:08:48 | INFO     | logging_config:428 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:08:48 | INFO     | logging_config:725 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:12:29 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:12:34 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:12:40 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:12:40 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:12:40 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:12:40 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:15:09 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:15:19 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:15:19 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:15:19 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:15:19 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:15:56 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:15:57 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:15:57 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:15:57 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:18:54 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:18:54 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:18:54 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:18:54 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:18:56 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:18:58 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:19:10 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:19:18 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:19:18 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:19:18 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:19:18 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:19:29 | INFO     | logging_config:149 | 🔍 Search: query='ad', category=None, sort=relevance/descending
+2026-04-24 03:19:31 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 03:19:31 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'ad', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 03:19:32 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-24 03:19:32 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ad (TTL: 3600s)
+2026-04-24 03:19:32 | INFO     | logging_config:171 | ✓ Search completed: 50 results
+2026-04-24 03:19:45 | INFO     | logging_config:196 | 💾 Save article http://arxiv.org/abs/2104.12589v1 for user Qwe@mail.ru
+2026-04-24 03:19:45 | INFO     | logging_config:211 | ✓ Article saved: http://arxiv.org/abs/2104.12589v1
+2026-04-24 03:19:47 | INFO     | logging_config:482 | 📚 Fetching library with details for Qwe@mail.ru
+2026-04-24 03:19:47 | INFO     | logging_config:482 | 📚 Fetching library with details for Qwe@mail.ru
+2026-04-24 03:19:50 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:19:50 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:19:50 | INFO     | logging_config:433 |  Fetching profile for Qwe@mail.ru
+2026-04-24 03:19:50 | INFO     | logging_config:730 | 📊 Fetching stats for Qwe@mail.ru
+2026-04-24 03:19:51 | INFO     | logging_config:482 | 📚 Fetching library with details for Qwe@mail.ru
+2026-04-24 03:19:51 | INFO     | logging_config:482 | 📚 Fetching library with details for Qwe@mail.ru
+2026-04-24 03:36:49 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:37:30 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:51:04 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:51:09 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:51:56 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:52:00 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:54:44 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:56:44 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:57:10 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:57:18 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 03:58:22 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:00:02 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:00:23 | INFO     | logging_config:121 | Login attempt: dekslalka@gmail.com
+2026-04-24 04:00:23 | WARNING  | logging_config:125 | ✗ Failed login: dekslalka@gmail.com
+2026-04-24 04:00:36 | INFO     | logging_config:99 | Registration attempt: QQQ@mail.ru
+2026-04-24 04:00:36 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-24 04:00:37 | INFO     | logging_config:110 | ✓ User registered: QQQ@mail.ru
+2026-04-24 04:00:44 | INFO     | logging_config:121 | Login attempt: QQQ@mail.ru
+2026-04-24 04:00:45 | INFO     | logging_config:129 | ✓ Login successful: QQQ@mail.ru
+2026-04-24 04:00:47 | INFO     | logging_config:731 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:00:47 | INFO     | logging_config:731 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:01:11 | INFO     | logging_config:482 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:01:11 | INFO     | logging_config:482 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:01:13 | INFO     | logging_config:731 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:01:13 | INFO     | logging_config:731 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:01:18 | INFO     | logging_config:147 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:01:20 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:01:20 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:01:20 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:01:20 | ERROR    | logging_config:173 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:01:27 | INFO     | logging_config:147 | 🔍 Search: query='machine', category=None, sort=relevance/descending
+2026-04-24 04:01:27 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'machine', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:01:28 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=machine&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:01:28 | ERROR    | logging_config:173 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=machine&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:01:37 | INFO     | logging_config:147 | 🔍 Search: query='Learning', category=None, sort=relevance/descending
+2026-04-24 04:01:37 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Learning', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:01:38 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=Learning&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:01:38 | ERROR    | logging_config:173 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=Learning&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:02:19 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:02:27 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:02:38 | INFO     | logging_config:147 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:02:40 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:02:40 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:02:40 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:02:40 | ERROR    | logging_config:173 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:06:44 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:06:52 | INFO     | logging_config:428 |  Fetching profile for QQQ@mail.ru
+2026-04-24 04:06:52 | INFO     | logging_config:725 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:06:52 | INFO     | logging_config:428 |  Fetching profile for QQQ@mail.ru
+2026-04-24 04:06:52 | INFO     | logging_config:725 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:06:56 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:06:58 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:06:58 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:06:58 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:06:58 | ERROR    | logging_config:170 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:07:25 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:07:35 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:07:37 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:07:37 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:07:52 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-24 04:07:52 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-24 04:07:52 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-24 04:07:55 | INFO     | logging_config:428 |  Fetching profile for QQQ@mail.ru
+2026-04-24 04:07:55 | INFO     | logging_config:725 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:07:55 | INFO     | logging_config:428 |  Fetching profile for QQQ@mail.ru
+2026-04-24 04:07:55 | INFO     | logging_config:725 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:07:57 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:07:57 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:08:21 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:11:05 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:11:12 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:11:15 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:15 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:16 | INFO     | logging_config:428 |  Fetching profile for QQQ@mail.ru
+2026-04-24 04:11:16 | INFO     | logging_config:726 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:11:16 | INFO     | logging_config:428 |  Fetching profile for QQQ@mail.ru
+2026-04-24 04:11:16 | INFO     | logging_config:726 | 📊 Fetching stats for QQQ@mail.ru
+2026-04-24 04:11:20 | INFO     | logging_config:144 | 🔍 Search: query='Ai', category=None, sort=relevance/descending
+2026-04-24 04:11:22 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:11:22 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-24 04:11:22 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-24 04:11:24 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user QQQ@mail.ru
+2026-04-24 04:11:24 | INFO     | logging_config:206 | ✓ Article saved: http://arxiv.org/abs/2603.28944v1
+2026-04-24 04:11:27 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:27 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'id%3Ahttp%3A//arxiv.org/abs/2603.28944v1', 'start': 0, 'max_results': 1, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:11:47 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:47 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'id%3Ahttp%3A//arxiv.org/abs/2603.28944v1', 'start': 0, 'max_results': 1, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:11:55 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:55 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'id%3Ahttp%3A//arxiv.org/abs/2603.28944v1', 'start': 0, 'max_results': 1, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:11:56 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:56 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'id%3Ahttp%3A//arxiv.org/abs/2603.28944v1', 'start': 0, 'max_results': 1, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:11:57 | ERROR    | arxiv:60 | arXiv API error: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-24 04:11:57 | ERROR    | logging_config:518 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-24 04:11:58 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:11:58 | ERROR    | logging_config:518 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:11:58 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:11:58 | ERROR    | logging_config:518 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:11:58 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:11:58 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'id%3Ahttp%3A//arxiv.org/abs/2603.28944v1', 'start': 0, 'max_results': 1, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:12:14 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:12:14 | ERROR    | logging_config:518 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:12:14 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:12:14 | ERROR    | logging_config:518 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=id%253Ahttp%253A%2F%2Farxiv.org%2Fabs%2F2603.28944v1&start=0&max_results=1&sortBy=relevance&sortOrder=descending
+2026-04-24 04:15:09 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:15:11 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:15:21 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:15:21 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:15:22 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2603.28944v1&max_results=1
+2026-04-24 04:15:22 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:15:37 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:15:37 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:15:37 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=15)
+2026-04-24 04:15:38 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2603.28944v1&max_results=1
+2026-04-24 04:15:52 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=15)
+2026-04-24 04:19:15 | INFO     | logging_config:144 | 🔍 Search: query='ФШ', category=None, sort=relevance/descending
+2026-04-24 04:19:17 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:19:17 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': '%D0%A4%D0%A8', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 04:19:32 | ERROR    | arxiv:60 | arXiv API error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%25D0%25A4%25D0%25A8&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:19:32 | ERROR    | logging_config:170 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%25D0%25A4%25D0%25A8&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-24 04:19:38 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:19:38 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-24 04:19:38 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-24 04:19:40 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2601.16513v1 for user QQQ@mail.ru
+2026-04-24 04:19:40 | INFO     | logging_config:206 | ✓ Article saved: http://arxiv.org/abs/2601.16513v1
+2026-04-24 04:19:42 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:19:43 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2601.16513v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2601.16513v1&max_results=1
+2026-04-24 04:19:58 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=15)
+2026-04-24 04:19:58 | INFO     | logging_config:477 | 📚 Fetching library with details for QQQ@mail.ru
+2026-04-24 04:19:58 | ERROR    | logging_config:528 | Failed to fetch article http://arxiv.org/abs/2601.16513v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2601.16513v1&max_results=1
+2026-04-24 04:20:13 | INFO     | arxiv:96 | ✓ Parsed 1 articles from arXiv
+2026-04-24 04:22:46 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:22:48 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:24:33 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:24:57 | INFO     | logging_config:96 | Registration attempt: WWW@mail.ru
+2026-04-24 04:24:57 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-24 04:24:57 | INFO     | logging_config:107 | ✓ User registered: WWW@mail.ru
+2026-04-24 04:25:05 | INFO     | logging_config:118 | Login attempt: WWW@mail.ru
+2026-04-24 04:25:06 | INFO     | logging_config:126 | ✓ Login successful: WWW@mail.ru
+2026-04-24 04:25:09 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:25:11 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:25:11 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-24 04:25:11 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-24 04:25:15 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2501.02842v1 for user WWW@mail.ru
+2026-04-24 04:25:17 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2501.02842v1 for user WWW@mail.ru
+2026-04-24 04:25:17 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2601.16513v1 for user WWW@mail.ru
+2026-04-24 04:25:18 | INFO     | logging_config:517 | 📚 Fetching library for WWW@mail.ru
+2026-04-24 04:25:18 | INFO     | logging_config:517 | 📚 Fetching library for WWW@mail.ru
+2026-04-24 04:25:22 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-24 04:25:22 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-24 04:25:22 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-24 04:25:25 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2501.02842v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:25:25 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2501.02842v1
+2026-04-24 04:25:27 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2501.02842v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:25:27 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2501.02842v1
+2026-04-24 04:25:27 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2601.16513v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:25:27 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2601.16513v1
+2026-04-24 04:25:32 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:25:32 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2603.28944v1
+2026-04-24 04:25:32 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:25:32 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2603.28944v1
+2026-04-24 04:25:33 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:25:33 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2603.28944v1
+2026-04-24 04:25:36 | INFO     | logging_config:517 | 📚 Fetching library for WWW@mail.ru
+2026-04-24 04:25:36 | INFO     | logging_config:517 | 📚 Fetching library for WWW@mail.ru
+2026-04-24 04:31:51 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:32:35 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 04:32:44 | INFO     | logging_config:118 | Login attempt: EEE@mail.ru
+2026-04-24 04:32:44 | WARNING  | logging_config:122 | ✗ Failed login: EEE@mail.ru
+2026-04-24 04:32:52 | INFO     | logging_config:96 | Registration attempt: EEE@mail.ru
+2026-04-24 04:32:52 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-24 04:32:53 | INFO     | logging_config:107 | ✓ User registered: EEE@mail.ru
+2026-04-24 04:33:00 | INFO     | logging_config:118 | Login attempt: EEE@mail.ru
+2026-04-24 04:33:00 | INFO     | logging_config:126 | ✓ Login successful: EEE@mail.ru
+2026-04-24 04:33:02 | INFO     | logging_config:470 |  Fetching profile for EEE@mail.ru
+2026-04-24 04:33:02 | INFO     | logging_config:780 | 📊 Fetching stats for EEE@mail.ru
+2026-04-24 04:33:02 | INFO     | logging_config:470 |  Fetching profile for EEE@mail.ru
+2026-04-24 04:33:02 | INFO     | logging_config:780 | 📊 Fetching stats for EEE@mail.ru
+2026-04-24 04:33:04 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:04 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:08 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-24 04:33:10 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 04:33:10 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-24 04:33:10 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-24 04:33:12 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user EEE@mail.ru
+2026-04-24 04:33:13 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:13 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:15 | INFO     | logging_config:780 | 📊 Fetching stats for EEE@mail.ru
+2026-04-24 04:33:15 | INFO     | logging_config:470 |  Fetching profile for EEE@mail.ru
+2026-04-24 04:33:15 | INFO     | logging_config:780 | 📊 Fetching stats for EEE@mail.ru
+2026-04-24 04:33:15 | INFO     | logging_config:470 |  Fetching profile for EEE@mail.ru
+2026-04-24 04:33:19 | INFO     | logging_config:191 | 💾 Save article http://arxiv.org/abs/2501.02842v1 for user EEE@mail.ru
+2026-04-24 04:33:20 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2501.02842v1
+2026-04-24 04:33:22 | WARNING  | logging_config:229 | ⚠️ Could not fetch arXiv details for http://arxiv.org/abs/2603.28944v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=10)
+2026-04-24 04:33:22 | INFO     | logging_config:248 | ✓ Article saved: http://arxiv.org/abs/2603.28944v1
+2026-04-24 04:33:24 | INFO     | logging_config:780 | 📊 Fetching stats for EEE@mail.ru
+2026-04-24 04:33:24 | INFO     | logging_config:470 |  Fetching profile for EEE@mail.ru
+2026-04-24 04:33:24 | INFO     | logging_config:470 |  Fetching profile for EEE@mail.ru
+2026-04-24 04:33:24 | INFO     | logging_config:780 | 📊 Fetching stats for EEE@mail.ru
+2026-04-24 04:33:25 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:27 | INFO     | arxiv:96 | ✓ Parsed 1 articles from arXiv
+2026-04-24 04:33:27 | ERROR    | logging_config:570 | Failed to fetch article http://arxiv.org/abs/2501.02842v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2501.02842v1&max_results=1
+2026-04-24 04:33:27 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:27 | INFO     | arxiv:96 | ✓ Parsed 1 articles from arXiv
+2026-04-24 04:33:35 | INFO     | logging_config:519 | 📚 Fetching library with details for EEE@mail.ru
+2026-04-24 04:33:35 | INFO     | arxiv:96 | ✓ Parsed 1 articles from arXiv
+2026-04-24 04:33:42 | ERROR    | logging_config:570 | Failed to fetch article http://arxiv.org/abs/2501.02842v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=15)
+2026-04-24 04:33:50 | ERROR    | logging_config:570 | Failed to fetch article http://arxiv.org/abs/2501.02842v1: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=15)
+2026-04-24 16:24:06 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-24 16:26:00 | INFO     | logging_config:118 | Login attempt: QQQ@mail.ru
+2026-04-24 16:26:00 | WARNING  | logging_config:122 | ✗ Failed login: QQQ@mail.ru
+2026-04-24 16:26:03 | INFO     | logging_config:118 | Login attempt: QQQ@mail.ru
+2026-04-24 16:26:03 | WARNING  | logging_config:122 | ✗ Failed login: QQQ@mail.ru
+2026-04-24 16:26:13 | INFO     | logging_config:96 | Registration attempt: SSS@mail.ru
+2026-04-24 16:26:13 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-24 16:26:13 | INFO     | logging_config:107 | ✓ User registered: SSS@mail.ru
+2026-04-24 16:26:21 | INFO     | logging_config:118 | Login attempt: SSS@mail.ru
+2026-04-24 16:26:21 | INFO     | logging_config:126 | ✓ Login successful: SSS@mail.ru
+2026-04-24 16:26:23 | INFO     | logging_config:470 |  Fetching profile for SSS@mail.ru
+2026-04-24 16:26:23 | INFO     | logging_config:780 | 📊 Fetching stats for SSS@mail.ru
+2026-04-24 16:26:23 | INFO     | logging_config:470 |  Fetching profile for SSS@mail.ru
+2026-04-24 16:26:23 | INFO     | logging_config:780 | 📊 Fetching stats for SSS@mail.ru
+2026-04-24 16:26:26 | INFO     | logging_config:519 | 📚 Fetching library with details for SSS@mail.ru
+2026-04-24 16:26:26 | INFO     | logging_config:519 | 📚 Fetching library with details for SSS@mail.ru
+2026-04-24 16:26:26 | INFO     | logging_config:603 | 🔍 Fetching search history for SSS@mail.ru
+2026-04-24 16:26:26 | INFO     | logging_config:603 | 🔍 Fetching search history for SSS@mail.ru
+2026-04-24 16:26:27 | INFO     | logging_config:687 | 💡 Generating recommendations for SSS@mail.ru
+2026-04-24 16:26:27 | INFO     | logging_config:687 | 💡 Generating recommendations for SSS@mail.ru
+2026-04-24 16:26:45 | INFO     | logging_config:470 |  Fetching profile for SSS@mail.ru
+2026-04-24 16:26:45 | INFO     | logging_config:780 | 📊 Fetching stats for SSS@mail.ru
+2026-04-24 16:26:45 | INFO     | logging_config:470 |  Fetching profile for SSS@mail.ru
+2026-04-24 16:26:45 | INFO     | logging_config:780 | 📊 Fetching stats for SSS@mail.ru
+2026-04-24 16:26:51 | INFO     | logging_config:144 | 🔍 Search: query='transformer architecture', category=None, sort=relevance/descending
+2026-04-24 16:26:53 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-24 16:26:53 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'transformer%20architecture', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 16:26:53 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-24 16:26:53 | INFO     | cache:68 | ✓ Cache set: arxiv:search:transformer architecture (TTL: 3600s)
+2026-04-24 16:26:53 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-24 16:26:58 | INFO     | logging_config:144 | 🔍 Search: query='Ai', category=None, sort=relevance/descending
+2026-04-24 16:26:58 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Ai', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-24 16:26:59 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-24 16:26:59 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-24 16:26:59 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 18:17:52 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 19:39:24 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 19:39:47 | INFO     | logging_config:118 | Login attempt: dekslalka@gmail.com
+2026-04-27 19:39:47 | WARNING  | logging_config:122 | ✗ Failed login: dekslalka@gmail.com
+2026-04-27 19:40:16 | INFO     | logging_config:96 | Registration attempt: WWW@mail.ru
+2026-04-27 19:40:16 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-27 19:40:16 | INFO     | logging_config:107 | ✓ User registered: WWW@mail.ru
+2026-04-27 19:40:23 | INFO     | logging_config:118 | Login attempt: WWW@mail.ru
+2026-04-27 19:40:23 | WARNING  | logging_config:122 | ✗ Failed login: WWW@mail.ru
+2026-04-27 19:40:26 | INFO     | logging_config:118 | Login attempt: WWW@mail.ru
+2026-04-27 19:40:26 | INFO     | logging_config:126 | ✓ Login successful: WWW@mail.ru
+2026-04-27 20:43:58 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 20:44:00 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 20:44:00 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:44:01 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:44:01 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-27 20:44:01 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:47:03 | INFO     | logging_config:144 | 🔍 Search: query='Math', category=None, sort=relevance/descending
+2026-04-27 20:47:03 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Math', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:47:04 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:47:04 | INFO     | cache:68 | ✓ Cache set: arxiv:search:math (TTL: 3600s)
+2026-04-27 20:47:04 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:47:12 | INFO     | logging_config:144 | 🔍 Search: query='Stat', category=None, sort=relevance/descending
+2026-04-27 20:47:12 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Stat', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:47:12 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:47:12 | INFO     | cache:68 | ✓ Cache set: arxiv:search:stat (TTL: 3600s)
+2026-04-27 20:47:12 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:47:21 | INFO     | logging_config:144 | 🔍 Search: query='Qs', category=None, sort=relevance/descending
+2026-04-27 20:47:21 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Qs', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:47:22 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:47:22 | INFO     | cache:68 | ✓ Cache set: arxiv:search:qs (TTL: 3600s)
+2026-04-27 20:47:22 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:47:46 | INFO     | logging_config:144 | 🔍 Search: query='Physics', category=None, sort=relevance/descending
+2026-04-27 20:47:46 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Physics', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:47:48 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:47:48 | INFO     | cache:68 | ✓ Cache set: arxiv:search:physics (TTL: 3600s)
+2026-04-27 20:47:48 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:48:02 | INFO     | logging_config:144 | 🔍 Search: query='Physics', category=cs, sort=relevance/descending
+2026-04-27 20:48:02 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Physics', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:48:03 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:48:03 | INFO     | cache:68 | ✓ Cache set: arxiv:search:physics:cat:cs (TTL: 3600s)
+2026-04-27 20:48:03 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:48:06 | INFO     | logging_config:396 | 📄 Export request: query='Physics', limit=10
+2026-04-27 20:48:06 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:physics:cat:cs
+2026-04-27 20:48:06 | INFO     | logging_config:442 | ✓ PDF generated: ai-search-report-Physics-20260427.pdf (51263 bytes) from cache
+2026-04-27 20:48:07 | INFO     | logging_config:144 | 🔍 Search: query='Physics', category=qbio, sort=relevance/descending
+2026-04-27 20:48:07 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Physics', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:48:10 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:48:10 | INFO     | cache:68 | ✓ Cache set: arxiv:search:physics:cat:qbio (TTL: 3600s)
+2026-04-27 20:48:10 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:52:33 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 20:52:49 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 20:52:51 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 20:52:51 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 20:52:51 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 20:53:43 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 20:53:53 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 20:53:55 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 20:53:55 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 20:53:55 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 20:54:03 | INFO     | logging_config:144 | 🔍 Search: query='Math', category=None, sort=relevance/descending
+2026-04-27 20:54:03 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:math
+2026-04-27 20:54:03 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 20:54:08 | INFO     | logging_config:144 | 🔍 Search: query='Machine', category=None, sort=relevance/descending
+2026-04-27 20:54:08 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'Machine', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:54:09 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 20:54:09 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine (TTL: 3600s)
+2026-04-27 20:54:09 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 20:54:16 | INFO     | logging_config:144 | 🔍 Search: query='Machine', category=physics, sort=relevance/descending
+2026-04-27 20:54:16 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND Machine', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:54:17 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-27 20:54:17 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine:cat:physics (TTL: 3600s)
+2026-04-27 20:54:17 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-27 20:54:20 | INFO     | logging_config:144 | 🔍 Search: query='Machine', category=math, sort=relevance/descending
+2026-04-27 20:54:20 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:math AND Machine', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:54:20 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-27 20:54:20 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine:cat:math (TTL: 3600s)
+2026-04-27 20:54:20 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-27 20:54:22 | INFO     | logging_config:144 | 🔍 Search: query='Machine', category=physics, sort=relevance/descending
+2026-04-27 20:54:22 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:machine:cat:physics
+2026-04-27 20:54:22 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND Machine', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:54:22 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-27 20:54:22 | INFO     | cache:68 | ✓ Cache set: arxiv:search:machine:cat:physics (TTL: 3600s)
+2026-04-27 20:54:22 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-27 20:54:27 | INFO     | logging_config:144 | 🔍 Search: query='..', category=None, sort=relevance/descending
+2026-04-27 20:54:27 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': '..', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:54:34 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-27 20:54:34 | INFO     | cache:68 | ✓ Cache set: arxiv:search:.. (TTL: 3600s)
+2026-04-27 20:54:34 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-27 20:55:08 | INFO     | logging_config:144 | 🔍 Search: query='..', category=physics, sort=relevance/descending
+2026-04-27 20:55:08 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'cat:physics AND ..', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 20:55:08 | INFO     | arxiv:96 | ✓ Parsed 0 articles from arXiv
+2026-04-27 20:55:08 | INFO     | cache:68 | ✓ Cache set: arxiv:search:..:cat:physics (TTL: 3600s)
+2026-04-27 20:55:08 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-27 20:55:10 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 20:55:10 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 20:55:10 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 21:54:14 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 21:54:14 | INFO     | arxiv:53 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 21:54:15 | INFO     | arxiv:96 | ✓ Parsed 50 articles from arXiv
+2026-04-27 21:54:15 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-27 21:54:15 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 21:54:26 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 21:54:26 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 21:54:26 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 21:56:38 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 21:56:42 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 21:56:53 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 21:56:55 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 21:56:55 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 21:56:55 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:00:03 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 22:00:22 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:00:24 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 22:00:24 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:00:24 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:00:27 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=physics, sort=relevance/descending
+2026-04-27 22:00:27 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'cat:physics AND AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 22:00:29 | INFO     | arxiv:85 | ✓ Parsed 0 articles from arXiv
+2026-04-27 22:00:29 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai:cat:physics (TTL: 3600s)
+2026-04-27 22:00:29 | INFO     | logging_config:166 | ✓ Search completed: 0 results
+2026-04-27 22:00:40 | INFO     | logging_config:144 | 🔍 Search: query='Math', category=None, sort=relevance/descending
+2026-04-27 22:00:40 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'Math', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 22:00:41 | INFO     | arxiv:85 | ✓ Parsed 50 articles from arXiv
+2026-04-27 22:00:41 | INFO     | cache:68 | ✓ Cache set: arxiv:search:math (TTL: 3600s)
+2026-04-27 22:00:41 | INFO     | logging_config:166 | ✓ Search completed: 50 results
+2026-04-27 22:00:50 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:00:50 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:00:50 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:00:51 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:00:51 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:00:51 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:00:52 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:00:52 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:00:52 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:00:53 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:00:53 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:00:53 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:01:17 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 22:01:28 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:01:30 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 22:01:30 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:01:30 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:02:59 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 22:04:16 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:04:18 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 22:04:18 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:04:18 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 22:04:42 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 22:05:19 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 22:05:21 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 22:05:21 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 22:05:21 | INFO     | logging_config:149 | ✓ Serving from cache
+2026-04-27 23:35:09 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:35:17 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:36:11 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:39:22 | INFO     | logging_config:144 | 🔍 Search: query='ФШ', category=None, sort=relevance/descending
+2026-04-27 23:39:24 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 23:39:24 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'ФШ', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:39:38 | INFO     | arxiv:85 | ✓ Parsed 7 articles from arXiv
+2026-04-27 23:39:38 | INFO     | cache:68 | ✓ Cache set: arxiv:search:фш (TTL: 3600s)
+2026-04-27 23:39:38 | INFO     | logging_config:166 | ✓ Search completed: 7 results
+2026-04-27 23:39:38 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 23:39:38 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:40:08 | ERROR    | logging_config:170 | Search error: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-27 23:40:15 | INFO     | logging_config:144 | 🔍 Search: query='math', category=None, sort=relevance/descending
+2026-04-27 23:40:15 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'math', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:40:45 | ERROR    | logging_config:170 | Search error: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-04-27 23:40:50 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:41:00 | INFO     | logging_config:144 | 🔍 Search: query='AI', category=None, sort=relevance/descending
+2026-04-27 23:41:02 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 23:41:02 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:41:12 | ERROR    | logging_config:170 | Search error: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=AI&start=0&max_results=50&sortBy=relevance&sortOrder=descending
+2026-04-27 23:43:49 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:43:52 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:44:01 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:44:10 | INFO     | logging_config:145 | 🔍 Search: query='AI', category=None, offset=0, limit=50
+2026-04-27 23:44:12 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 23:44:12 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:44:13 | INFO     | arxiv:85 | ✓ Parsed 50 articles from arXiv
+2026-04-27 23:44:13 | INFO     | cache:68 | ✓ Cache set: arxiv:search:ai (TTL: 3600s)
+2026-04-27 23:44:13 | INFO     | logging_config:170 | ✓ Search completed: 50 results
+2026-04-27 23:44:41 | INFO     | logging_config:145 | 🔍 Search: query='AI', category=None, offset=0, limit=5
+2026-04-27 23:44:41 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:44:41 | INFO     | logging_config:151 | ✓ Serving from cache
+2026-04-27 23:44:49 | INFO     | logging_config:145 | 🔍 Search: query='AI', category=None, offset=5, limit=5
+2026-04-27 23:44:49 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 5, 'max_results': 5, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:44:49 | INFO     | arxiv:85 | ✓ Parsed 5 articles from arXiv
+2026-04-27 23:44:49 | INFO     | logging_config:170 | ✓ Search completed: 5 results
+2026-04-27 23:46:56 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:46:59 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:47:04 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:47:27 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:47:29 | INFO     | cache:26 | ✓ Connected to Redis
+2026-04-27 23:47:29 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:47:40 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:47:40 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'math', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:47:41 | INFO     | arxiv:89 | ✓ Parsed 50 articles, total available: 0
+2026-04-27 23:47:41 | INFO     | cache:68 | ✓ Cache set: arxiv:search:math (TTL: 3600s)
+2026-04-27 23:47:41 | INFO     | logging_config:167 | ✓ Search: 50 returned, 0 total
+2026-04-27 23:48:23 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:48:23 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:48:40 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:48:40 | INFO     | cache:51 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:51:06 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:51:08 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:51:51 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-27 23:52:08 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:52:10 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-27 23:52:10 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'AI', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:52:10 | INFO     | arxiv:109 | ✓ Parsed 50 articles, total available: 55672
+2026-04-27 23:52:10 | INFO     | cache:77 | ✓ Cache set: arxiv:search:ai (TTL: 3600s, total: 50)
+2026-04-27 23:52:10 | INFO     | logging_config:167 | ✓ Search: 50 returned, 55672 total
+2026-04-27 23:53:32 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:53:32 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:53:35 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:53:35 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:53:40 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:53:40 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:53:44 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:53:44 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'math', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-27 23:53:44 | INFO     | arxiv:109 | ✓ Parsed 50 articles, total available: 714996
+2026-04-27 23:53:44 | INFO     | cache:77 | ✓ Cache set: arxiv:search:math (TTL: 3600s, total: 50)
+2026-04-27 23:53:44 | INFO     | logging_config:167 | ✓ Search: 50 returned, 714996 total
+2026-04-27 23:53:59 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:53:59 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:54:00 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:54:00 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:54:01 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:54:01 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:54:01 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-27 23:54:01 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:54:45 | INFO     | logging_config:118 | Login attempt: dekslalka@gmail.com
+2026-04-27 23:54:45 | WARNING  | logging_config:122 | ✗ Failed login: dekslalka@gmail.com
+2026-04-27 23:54:52 | INFO     | logging_config:118 | Login attempt: WWW@mail.ru
+2026-04-27 23:54:52 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-27 23:54:52 | INFO     | logging_config:126 | ✓ Login successful: WWW@mail.ru
+2026-04-27 23:54:54 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:54:54 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:54:55 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:54:55 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:54:58 | INFO     | logging_config:144 | 🔍 Search: query='Math', offset=0, limit=50
+2026-04-27 23:54:58 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:math
+2026-04-27 23:59:25 | INFO     | logging_config:118 | Login attempt: WWW@mail.ru
+2026-04-27 23:59:25 | INFO     | logging_config:126 | ✓ Login successful: WWW@mail.ru
+2026-04-27 23:59:31 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-27 23:59:31 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-27 23:59:50 | INFO     | logging_config:118 | Login attempt: WWW@mail.ru
+2026-04-27 23:59:50 | INFO     | logging_config:126 | ✓ Login successful: WWW@mail.ru
+2026-04-28 00:00:57 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:01:31 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=10
+2026-04-28 00:01:33 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:01:33 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:02:05 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-28 00:02:05 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:math
+2026-04-28 00:02:08 | INFO     | logging_config:144 | 🔍 Search: query='math', offset=0, limit=50
+2026-04-28 00:02:08 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'cat:physics AND math', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-28 00:02:13 | WARNING  | arxiv:83 | ⚠️ Could not parse totalResults from arXiv response, using entries count
+2026-04-28 00:02:13 | INFO     | arxiv:109 | ✓ Parsed 0 articles, total available: 0
+2026-04-28 00:02:13 | INFO     | cache:77 | ✓ Cache set: arxiv:search:math:cat:physics (TTL: 3600s, total: 0)
+2026-04-28 00:02:13 | INFO     | logging_config:167 | ✓ Search: 0 returned, 0 total
+2026-04-28 00:02:16 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=50
+2026-04-28 00:02:16 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:04:59 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:05:03 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:05:14 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=0, limit=50
+2026-04-28 00:05:16 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:05:16 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:05:16 | INFO     | logging_config:151 | ✓ Cache hit: 50 articles, total=50
+2026-04-28 00:07:04 | INFO     | logging_config:144 | 🔍 Search: query='AI', offset=0, limit=10
+2026-04-28 00:07:04 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:07:04 | INFO     | logging_config:151 | ✓ Cache hit: 50 articles, total=50
+2026-04-28 00:10:32 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:10:43 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=0, limit=50
+2026-04-28 00:10:45 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:10:45 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'Ai', 'start': 0, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-28 00:10:47 | INFO     | arxiv:134 | ✓ Parsed 50 articles, total available: 55672
+2026-04-28 00:10:47 | INFO     | cache:77 | ✓ Cache set: arxiv:search:ai (TTL: 3600s, total: 55672)
+2026-04-28 00:10:47 | INFO     | logging_config:175 | ✓ Search: 50 returned, 55672 total
+2026-04-28 00:10:55 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=50, limit=50
+2026-04-28 00:10:55 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'Ai', 'start': 50, 'max_results': 50, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-28 00:10:56 | INFO     | arxiv:134 | ✓ Parsed 50 articles, total available: 55672
+2026-04-28 00:10:56 | INFO     | logging_config:175 | ✓ Search: 50 returned, 55672 total
+2026-04-28 00:11:04 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=0, limit=50
+2026-04-28 00:11:04 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:11:04 | INFO     | logging_config:151 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:11:10 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:11:10 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:11:10 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:11:10 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:13:35 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:13:35 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:13:35 | INFO     | logging_config:151 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:14:29 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:14:41 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:14:43 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:14:43 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:14:43 | INFO     | logging_config:151 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:16:03 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:16:03 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:16:03 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:16:03 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:18:47 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:18:47 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:19:28 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:19:34 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:19:42 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:19:42 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:19:42 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:19:42 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:19:51 | INFO     | logging_config:144 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:19:53 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:19:53 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:19:53 | INFO     | logging_config:151 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:19:55 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:19:55 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:19:55 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:19:55 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:22:31 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:22:40 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:22:40 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:22:40 | ERROR    | logging_config:890 | Search activity stats error: fromisoformat: argument must be str
+2026-04-28 00:22:40 | INFO     | logging_config:484 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:22:40 | ERROR    | logging_config:890 | Search activity stats error: fromisoformat: argument must be str
+2026-04-28 00:22:40 | INFO     | logging_config:794 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:32:14 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:32:17 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:32:29 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:32:39 | INFO     | logging_config:522 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:32:39 | INFO     | logging_config:832 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:32:39 | ERROR    | logging_config:928 | Search activity stats error: fromisoformat: argument must be str
+2026-04-28 00:32:39 | INFO     | logging_config:522 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:32:39 | ERROR    | logging_config:928 | Search activity stats error: fromisoformat: argument must be str
+2026-04-28 00:32:39 | INFO     | logging_config:832 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:35:41 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:36:26 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:36:35 | INFO     | logging_config:522 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:36:35 | INFO     | logging_config:832 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:36:35 | INFO     | logging_config:925 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 00:36:35 | INFO     | logging_config:522 |  Fetching profile for WWW@mail.ru
+2026-04-28 00:36:35 | INFO     | logging_config:925 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 00:36:35 | INFO     | logging_config:832 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 00:38:57 | INFO     | logging_config:571 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 00:38:57 | INFO     | logging_config:571 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 00:39:01 | INFO     | logging_config:145 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:39:03 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:39:03 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:39:03 | INFO     | logging_config:152 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:39:05 | INFO     | logging_config:243 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:39:06 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 00:39:08 | INFO     | logging_config:243 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:39:08 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 00:43:33 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:43:47 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:44:00 | INFO     | logging_config:145 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:44:02 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:44:02 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:44:02 | INFO     | logging_config:152 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:44:04 | INFO     | logging_config:243 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:44:04 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 00:44:06 | INFO     | logging_config:596 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 00:44:06 | INFO     | logging_config:596 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 00:46:32 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:46:41 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:46:51 | INFO     | logging_config:149 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:46:53 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:46:53 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:46:53 | INFO     | logging_config:156 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:46:55 | INFO     | logging_config:247 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:46:55 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 00:50:24 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:50:38 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:50:47 | INFO     | logging_config:149 | 🔍 Search: query='AI', offset=0, limit=10
+2026-04-28 00:50:49 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:50:49 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:50:49 | INFO     | logging_config:156 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:50:51 | INFO     | logging_config:247 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:50:51 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 00:51:10 | INFO     | logging_config:247 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:51:10 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 00:59:07 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 00:59:15 | INFO     | logging_config:583 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 00:59:15 | INFO     | logging_config:583 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 00:59:18 | INFO     | logging_config:149 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 00:59:20 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 00:59:20 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 00:59:20 | INFO     | logging_config:156 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 00:59:23 | INFO     | logging_config:247 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 00:59:24 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:03:28 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:03:39 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:03:48 | INFO     | logging_config:149 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 01:03:50 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 01:03:50 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 01:03:50 | INFO     | logging_config:156 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 01:05:19 | INFO     | logging_config:122 | Login attempt: WWW@mail.ru
+2026-04-28 01:05:19 | WARNING  | passlib.handlers.bcrypt:622 | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\staji\Desktop\Диплом\ai-search-assistant\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-28 01:05:19 | INFO     | logging_config:130 | ✓ Login successful: WWW@mail.ru
+2026-04-28 01:05:21 | INFO     | logging_config:149 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 01:05:21 | INFO     | cache:55 | ✓ Cache hit: arxiv:search:ai
+2026-04-28 01:05:21 | INFO     | logging_config:156 | ✓ Cache hit: 50 articles, total=55672
+2026-04-28 01:05:22 | INFO     | logging_config:247 | 💾 Save article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 01:05:23 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:05:23 | INFO     | logging_config:315 | ✓ Article saved: http://arxiv.org/abs/2603.28944v1
+2026-04-28 01:05:24 | INFO     | logging_config:591 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:05:25 | ERROR    | logging_config:642 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2603.28944v1&max_results=1
+2026-04-28 01:05:25 | INFO     | logging_config:591 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:05:25 | ERROR    | logging_config:642 | Failed to fetch article http://arxiv.org/abs/2603.28944v1: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?id_list=2603.28944v1&max_results=1
+2026-04-28 01:16:20 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:16:39 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:16:51 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:16:52 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:16:52 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:16:52 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:16:58 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:16:58 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:16:58 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:16:58 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:10 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:19:16 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:19:35 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:19:35 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:35 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:19:35 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:39 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:19:39 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:39 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:19:39 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:46 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:19:46 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:46 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:19:46 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:19:46 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:19:46 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:20:10 | INFO     | logging_config:149 | 🔍 Search: query='Ai', offset=0, limit=10
+2026-04-28 01:20:12 | INFO     | cache:25 | ✓ Connected to Redis
+2026-04-28 01:20:12 | INFO     | arxiv:46 | 🔍 arXiv API request: {'search_query': 'Ai', 'start': 0, 'max_results': 10, 'sortBy': 'relevance', 'sortOrder': 'descending'}
+2026-04-28 01:20:12 | INFO     | arxiv:134 | ✓ Parsed 10 articles, total available: 55672
+2026-04-28 01:20:12 | INFO     | cache:77 | ✓ Cache set: arxiv:search:ai (TTL: 3600s, total: 55672)
+2026-04-28 01:20:12 | INFO     | logging_config:198 | ✓ Search: 10 returned, 55672 total
+2026-04-28 01:20:24 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:20:24 | INFO     | logging_config:868 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:20:24 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:20:24 | INFO     | logging_config:868 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:20:24 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:20:24 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:20:28 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=14, found=15 days
+2026-04-28 01:20:28 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=30, found=29 days
+2026-04-28 01:20:29 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=90, found=29 days
+2026-04-28 01:20:39 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:20:39 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:20:39 | INFO     | logging_config:775 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:20:39 | INFO     | logging_config:775 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:20:42 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:20:42 | INFO     | logging_config:868 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:20:42 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:20:42 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:20:42 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:20:42 | INFO     | logging_config:868 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:22:34 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:22:44 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:22:44 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:22:44 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:22:44 | INFO     | arxiv:134 | ✓ Parsed 1 articles, total available: 1
+2026-04-28 01:22:46 | INFO     | logging_config:745 | 🗑️ Remove article http://arxiv.org/abs/2603.28944v1 for user WWW@mail.ru
+2026-04-28 01:22:47 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:22:47 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:23:00 | INFO     | logging_config:775 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:23:00 | INFO     | logging_config:775 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:23:03 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:23:03 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:23:03 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:23:03 | INFO     | logging_config:868 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:23:03 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:23:03 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:23:03 | INFO     | logging_config:961 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:23:03 | INFO     | logging_config:868 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:23:32 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:23:32 | INFO     | logging_config:684 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:25:55 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:25:59 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:26:11 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:26:11 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:26:12 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:26:12 | INFO     | logging_config:853 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:26:12 | INFO     | logging_config:946 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:26:12 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:26:12 | INFO     | logging_config:946 | 📊 Activity query: user=3, days=7, found=8 days
+2026-04-28 01:26:12 | INFO     | logging_config:853 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:26:12 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:26:12 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:26:13 | INFO     | logging_config:760 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:26:13 | INFO     | logging_config:760 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:26:59 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:27:56 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:27:56 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:31:52 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:31:57 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:32:07 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:32:07 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:32:08 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:32:08 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:32:10 | INFO     | logging_config:726 | 🗑️ Clearing all search history for WWW@mail.ru
+2026-04-28 01:32:10 | INFO     | logging_config:734 | ✓ Cleared 154 history records
+2026-04-28 01:32:11 | INFO     | logging_config:804 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:32:11 | INFO     | logging_config:804 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:32:39 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:32:47 | INFO     | logging_config:804 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:32:47 | INFO     | logging_config:804 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:46:02 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:46:02 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:46:02 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:46:02 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:46:03 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:46:03 | INFO     | logging_config:897 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:46:03 | INFO     | logging_config:990 | 📊 Activity query: user=3, days=7, found=7 days
+2026-04-28 01:46:03 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:46:03 | INFO     | logging_config:990 | 📊 Activity query: user=3, days=7, found=7 days
+2026-04-28 01:46:03 | INFO     | logging_config:897 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:50:24 | INFO     | logging_config:804 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:50:24 | INFO     | logging_config:804 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:52:35 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:54:40 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:54:43 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:54:51 | INFO     | logging_config:27 | 🪵 Logging initialized: level=INFO, file=logs/app.log
+2026-04-28 01:55:03 | INFO     | logging_config:801 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:55:03 | INFO     | logging_config:801 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:55:11 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:55:11 | INFO     | logging_config:895 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:55:11 | INFO     | logging_config:988 | 📊 Activity query: user=3, days=7, found=7 days
+2026-04-28 01:55:11 | INFO     | logging_config:542 |  Fetching profile for WWW@mail.ru
+2026-04-28 01:55:11 | INFO     | logging_config:988 | 📊 Activity query: user=3, days=7, found=7 days
+2026-04-28 01:55:11 | INFO     | logging_config:895 | 📊 Fetching stats for WWW@mail.ru
+2026-04-28 01:55:12 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:55:12 | INFO     | logging_config:589 | 📚 Fetching library with details for WWW@mail.ru
+2026-04-28 01:55:12 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:55:12 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:55:13 | INFO     | logging_config:801 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:55:13 | INFO     | logging_config:801 | 💡 Generating recommendations for WWW@mail.ru
+2026-04-28 01:55:14 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
+2026-04-28 01:55:14 | INFO     | logging_config:683 | 🔍 Fetching search history for WWW@mail.ru
